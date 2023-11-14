@@ -1,7 +1,9 @@
 # GUI
 ## Tactical Overview
+
 * Login
 * On the left hand side select **tactical overview**
+
 ## mass service enabler
 * Configure
 * Core Configure Manager
